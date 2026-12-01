@@ -70,6 +70,7 @@ python3 -m http.server 8899
 ## 相关
 
 - **[`docs/实现笔记.md`](docs/实现笔记.md)** — 这个站怎么搭的：原图通道怎么挖的、清晰度实测、体积与 LFS 的账、去重逻辑、域名与部署。实现细节都在这儿，README 不掺和技术。
+- **[`tools/`](tools/README.md)** — 归档流水线：怎么把新作品抓下来、为什么只能这么抓（抖音公开路径收紧了三次）、统计数字从哪来。
 - **[`video-parse`](https://github.com/poboll/video-parse)** — 从这站里长出来的解析器：抖音 + 小红书通用视频/图文化解析，Playwright 驱动，带登录态持久化。
 
 ---
